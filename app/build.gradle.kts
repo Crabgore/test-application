@@ -43,6 +43,7 @@ dependencies {
     implementation(projects.core)
     implementation(projects.utils)
     implementation(projects.network)
+    implementation(projects.navigation)
 
     //AndroidX
     implementation(libs.androidx.core.ktx)
