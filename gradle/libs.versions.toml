@@ -11,13 +11,15 @@ androidxLifecycle = "2.10.0"
 composeBom = "2026.02.01"
 koin = "4.1.1"
 ktor = "3.3.3"
-ktorfitPlugin = "2.6.5"
+# ktorfitPlugin = "2.6.5"   ← COMMENT (не будем использовать Gradle plugin)
 ktorfit = "2.6.4"
 ksp = "2.2.21-2.0.4"
 appcompat = "1.7.1"
 
 [libraries]
 androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
+
+# AndroidX test
 junit = { group = "junit", name = "junit", version.ref = "junit" }
 androidx-junit = { group = "androidx.test.ext", name = "junit", version.ref = "junitVersion" }
 androidx-espresso-core = { group = "androidx.test.espresso", name = "espresso-core", version.ref = "espressoCore" }
@@ -57,7 +59,6 @@ koin-android = { module = "io.insert-koin:koin-android" }
 koin-compose = { module = "io.insert-koin:koin-compose" }
 koin-compose-viewmodel = { module = "io.insert-koin:koin-compose-viewmodel" }
 koin-compose-viewmodel-navigation = { module = "io.insert-koin:koin-compose-viewmodel-navigation" }
-# Koin Jetpack Compose
 koin-androidx-compose = { module = "io.insert-koin:koin-androidx-compose" }
 
 # Ktor
@@ -70,8 +71,9 @@ ktor-client-auth = { module = "io.ktor:ktor-client-auth", version.ref = "ktor" }
 ktor-client-serialization = { module = "io.ktor:ktor-client-serialization", version.ref = "ktor" }
 ktor-serialization-json = { module = "io.ktor:ktor-serialization-kotlinx-json", version.ref = "ktor" }
 
-# Ktorfit
-ktorfit-lib = { module = "de.jensklingenberg.ktorfit:ktorfit-lib", version.ref  = "ktorfit" }
+# Ktorfit (только runtime)
+ktorfit-lib = { module = "de.jensklingenberg.ktorfit:ktorfit-lib", version.ref = "ktorfit" }
+
 androidx-appcompat = { group = "androidx.appcompat", name = "appcompat", version.ref = "appcompat" }
 
 [plugins]
@@ -79,15 +81,9 @@ android-application = { id = "com.android.application", version.ref = "agp" }
 kotlin-compose = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }
 androidLibrary = { id = "com.android.library", version.ref = "agp" }
 kotlinAndroid = { id = "org.jetbrains.kotlin.android", version.ref = "kotlin" }
-easylauncher = { id = "com.starter.easylauncher", version = "6.4.1" }
 kotlinSerialization = { id = "org.jetbrains.kotlin.plugin.serialization", version.ref = "kotlin" }
 kotlinParcelize = { id = "org.jetbrains.kotlin.plugin.parcelize" }
-firebasePerf = { id = "com.google.firebase.firebase-perf", version = "2.0.2" }
-firebaseCrashlytics = { id = "com.google.firebase.crashlytics", version = "3.0.6" }
-googleServices = { id = "com.google.gms.google-services", version = "4.4.4" }
-ktorfit = { id = "de.jensklingenberg.ktorfit", version.ref = "ktorfitPlugin" }
 ksp = { id = "com.google.devtools.ksp", version.ref = "ksp" }
 
-# Plugins defined by this project
+# Твои свои плагины
 testapp-android-library = { id = "testapp.android.library" }
-

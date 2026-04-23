@@ -3,7 +3,6 @@ import org.gradle.kotlin.dsl.implementation
 plugins {
     id("com.android.library")
     alias(libs.plugins.kotlinSerialization)
-    alias(libs.plugins.ktorfit)
 }
 
 android {
@@ -17,6 +16,7 @@ android {
 
 dependencies {
     implementation(projects.core)
+    implementation(projects.utils)
 
     //Koin
     implementation(project.dependencies.platform(libs.koin.bom))
@@ -31,7 +31,5 @@ dependencies {
     implementation(libs.ktor.serialization.json)
     implementation(libs.ktor.client.logging)
 
-    // Ktorfit
     implementation(libs.ktorfit.lib)
-
 }
