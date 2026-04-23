@@ -1,3 +1,4 @@
+enableFeaturePreview("TYPESAFE_PROJECT_ACCESSORS")
 pluginManagement {
     repositories {
         google {
@@ -22,7 +23,8 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "Test Application"
+rootProject.name = "TestApplication"
 include(":app")
 include(":core")
 include(":network")
+include(":utils")
